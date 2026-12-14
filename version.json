@@ -6,9 +6,9 @@
     "sha256": "6935ba0410478268a1a0d28edad5f7fb7f833bd4d27950ff966b814e7e355b8b"
   },
   "mobile": {
-    "versionCode": 221,
-    "versionName": "0.1.22",
-    "apk": "mobile/sintonia-mobile-0.1.22.apk",
-    "sha256": "b27e647286546591f61cd32e4cd43207193f04cdcad36e21d1673f0ba10662c4"
+    "versionCode": 241,
+    "versionName": "0.2.24",
+    "apk": "mobile/sintonia-mobile-0.2.24.apk",
+    "sha256": "cec571b5e1c67206a4e077be2d661dbefd53a002993c1e00c3cfad0e891b0575"
   }
 }
