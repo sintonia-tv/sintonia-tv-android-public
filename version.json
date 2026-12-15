@@ -1,9 +1,9 @@
 {
   "tv": {
-    "versionCode": 242,
-    "versionName": "0.2.24",
-    "apk": "tv/sintonia-tv-0.2.24.apk",
-    "sha256": "6935ba0410478268a1a0d28edad5f7fb7f833bd4d27950ff966b814e7e355b8b"
+    "versionCode": 262,
+    "versionName": "0.2.26",
+    "apk": "tv/sintonia-tv-0.2.26.apk",
+    "sha256": "138b9c95aa76262356ff735c8b3b04ceb432b4a8df4055bc666635cc332aa482"
   },
   "mobile": {
     "versionCode": 241,
